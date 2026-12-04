@@ -10,3 +10,13 @@ then move j forward
  else store starting and ending
  move j to next unsused pos
  return the ans
+
+ex 
+ nums = {0, 1, 2, 4, 5, 7};
+
+ i=0,j=0
+ check num[1] == num[0]+1 give 1 ==1 so move j to 1
+ chekc enxt then j to 2 
+ since 4 no = 3
+ stop
+ i=0j=2
