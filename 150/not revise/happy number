@@ -1,0 +1,16 @@
+https://leetcode.com/problems/happy-number/description/?envType=study-plan-v2&envId=top-interview-150
+Take each digit of the number.
+Square each digit.
+Add all the squared digits.
+Repeat the process using the new sum.
+If you eventually reach 1, return true.
+If you get stuck in a repeating cycle, return false.
+
+declare a set to stores numbers we have already encountered.
+If a number appears again, we are in a cycle
+and if its beocme 1 it is HN
+
+continue while we havent reached 1 i.e our HN or we havent encoutnered it beofre
+
+then extract last dig sq it  and remov elast digit make newly cal num our sum
+If we reached 1, return true else flase

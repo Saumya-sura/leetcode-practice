@@ -1,0 +1,24 @@
+https://leetcode.com/problems/contains-duplicate-ii/submissions/2193668366/
+Find duplicate numbers. If the distance is less than or equal to k, return true. else false
+
+
+decalre a map
+ traverse and Checks whether the current number is already present in our map
+ Calculates the distance between the current index and its previous index.
+ if within k we got it
+ Updates the number's most recent index.
+ If we finish the loop without finding a valid pair, return false.
+
+ EX:
+ nums = [1, 2, 3, 1]
+k = 3
+
+1:0 
+2:1
+3:2
+
+
+at index 3 
+3-0
+=3
+3<=3 retunr true

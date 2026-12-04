@@ -1,0 +1,12 @@
+https://leetcode.com/problems/summary-ranges/?envType=study-plan-v2&envId=top-interview-150
+
+declare a  vector  string and n,i,j
+now while j  is less than n i.e reaches end 
+mark curr as beg of a new range
+
+check now next index exists and Checks whether the next number is consecutive. 
+then move j forward
+ if range only has 1 number  covert to strign and store it 
+ else store starting and ending
+ move j to next unsused pos
+ return the ans
