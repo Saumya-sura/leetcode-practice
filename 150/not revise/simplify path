@@ -1,0 +1,18 @@
+https://leetcode.com/problems/simplify-path/submissions/?envType=study-plan-v2&envId=top-interview-150
+create a stack 
+then a string stream to extract individual 
+create a temp string to store individual
+now use getline to extract chars from strema until there is a delimiter
+chekc if word is empty or a single dot we continue
+if there are double dots  and stakc not epty then pop
+
+else we push word if we dont have antyhting
+now create ans
+while stakc is not empty
+ans = "/" + st.top() + ans;
+then rmeove the top
+ and eturn ans
+
+ ex 
+ path = "/home/user/../documents/./file"
+ 
