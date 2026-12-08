@@ -1,0 +1,11 @@
+https://leetcode.com/problems/merge-intervals/description/?envType=study-plan-v2&envId=top-interview-150
+
+sort from  beg tp end
+create vectoe vecvtor  int for merged
+
+now chekc for loop intervals
+If merged is empty or no overlap, add the interval
+
+There is an overlap, so merge by updating the end time
+
+return merged
