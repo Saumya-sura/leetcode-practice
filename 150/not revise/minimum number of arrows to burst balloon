@@ -1,0 +1,40 @@
+https://leetcode.com/problems/minimum-number-of-arrows-to-burst-balloons/?envType=study-plan-v2&envId=top-interview-150
+
+greedy +sorting
+
+sorting based on  ending points
+declare a=1
+shoot our first arrow at the ending point of the first balloon.
+fro loop form 2 
+check whether the starting point of the current balloon is greater than where our arrow was shot
+If YES: The balloon cannot be burst by our previous arrow. We need another arrow.
+If NO: The balloon overlaps with our previous arrow position, so it gets burst by the same arrow.
+increase arrow
+Update the arrow position to the ending point of the current balloon
+
+return the arrow
+ex
+
+points = {{10,16},{2,8},{1,6},{7,12}};
+
+sorting 
+{{1,6},{2,8},{7,12},{10,16}}
+
+end =6,
+arrow =1
+
+
+iteration 1
+{2,8}
+2 > 6 → False
+so no arrow needed
+
+
+now 7 > 6 → True
+
+arrows = 2
+
+10,16}
+10> 12 → False
+so no
+
