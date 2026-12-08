@@ -1,0 +1,24 @@
+https://leetcode.com/problems/insert-interval/?envType=study-plan-v2&envId=top-interview-150
+
+one result vector to stor merged intervlas, ,n
+
+add intervlas that come before the new itnervlas os 
+Makes sure we don't go outside the array. e ending value of the current intervashoudl less than be startign of new 
+
+merge
+
+then add rmaiing
+
+ex
+intervals = {{1,3},{6,9}};
+newInterval = {2,5};
+1,3 since 3 is greate than 2 so false
+
+1 less than 5  true 
+so merge  Start = min(2,1) = 1
+End = max(5,3) = 5
+next tinerval 6,9  false
+ add merged itnervals
+ 1,5
+  andthen add 6,9
+  result = {{1,5},{6,9}}
