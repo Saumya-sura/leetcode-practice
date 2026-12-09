@@ -15,4 +15,11 @@ then rmeove the top
 
  ex 
  path = "/home/user/../documents/./file"
+ ans  = ''
+ home
+ home,user
+ home
+ home, docs
+ home,docs,
+ home ,docs,file
  
