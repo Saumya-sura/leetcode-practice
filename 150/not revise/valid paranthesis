@@ -1,0 +1,20 @@
+https://leetcode.com/problems/valid-parentheses/submissions/1644843383/?envType=study-plan-v2&envId=top-interview-150
+
+first we creae a stack
+visit each 
+check opening and push
+if takc is epty then false
+
+now lets see top
+remove top to see if it mathces
+
+ex 
+s = "{[()]}"
+empty 
+{
+{  [
+    {  [  (
+        mathces then pop )
+{  [
+    {
+        
