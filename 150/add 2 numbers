@@ -1,0 +1,16 @@
+https://leetcode.com/problems/add-two-numbers/description/?envType=study-plan-v2&envId=top-interview-150
+
+
+Creates a starting dummy node.
+Creates a pointer that tells us where to insert the next digi
+create a carry
+Continue while either list has digits left or a carry remains
+Start the addition with the previous carr
+If the first list still has a node, add its value and move to the next node
+Do the same for the second list.
+Gets the carry. For example, 10 / 10 = 1.
+Stores only the last digit. For example, 10 % 10 = 0
+Moves to the newly created node.
+return ans  by skipping dummy
+
+ex
