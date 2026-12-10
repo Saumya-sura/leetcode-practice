@@ -14,3 +14,13 @@ Moves to the newly created node.
 return ans  by skipping dummy
 
 ex
+l1 = [2, 4, 3]
+l2 = [5, 6, 4]
+
+iterationn    l1    l2   sum   carry    digit stored
+1               2   5   7       0       7
+2           4       6   10      1       0
+3           3   4   8           0   8
+
+compelxity medium
+revise 1
