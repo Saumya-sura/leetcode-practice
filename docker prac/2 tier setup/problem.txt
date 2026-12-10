@@ -1,0 +1,19 @@
+Context: Yesterday you focused on packaging and health-checking a single container. Today, you are wiring up a two-tier setup where a backend cache (redis) must stay completely unreachable from the host machine, while an API/web container can reach it by container name using Docker's embedded DNS server (127.0.0.11).
+
+Tasks:
+
+Create a Custom Network: Create a user-defined bridge network named backend-net with a custom subnet of 172.25.0.0/24.
+
+Run an Isolated Cache: Start a redis:7-alpine container named cache-db attached to backend-net. Do not publish any ports to the host.
+
+Run a Web Client Container: Start an alpine:latest container named api-client attached to backend-net that stays running in the background (for example, using sleep infinity).
+
+Test Internal DNS & Connectivity: Write the commands to:
+
+Install redis CLI tools (or nc) inside api-client and send a PING to cache-db on port 6379 using its container name—not its IP address.
+
+Confirm that api-client is using Docker's embedded DNS server by inspecting /etc/resolv.conf.
+
+Prove Network Isolation: Start a temporary container (--rm) on the default bridge network and attempt to resolve cache-db with nslookup or ping to verify that containers outside backend-net cannot reach or resolve it.
+
+Inspect & Clean Up: Write the commands to inspect the IP addresses assigned inside backend-net, then stop/remove both containers and delete the network.

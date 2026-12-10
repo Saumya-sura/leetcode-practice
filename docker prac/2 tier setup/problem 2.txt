@@ -1,0 +1,34 @@
+Define the Database Service (db):
+
+Use the postgres:16-alpine image.
+
+Set POSTGRES_USER, POSTGRES_PASSWORD, and POSTGRES_DB via environment variables (or a .env file).
+
+Persist database data using a named volume pg-data mounted to /var/lib/postgresql/data.
+
+Add a healthcheck using pg_isready that runs every 5 seconds, times out after 3 seconds, and retries up to 5 times.
+
+Enforce Resource Limits:
+
+Cap the db service to a maximum of 0.5 CPUs and 256m of memory so it cannot exhaust host resources.
+
+Define the Dependent App Service (app):
+
+Use alpine:latest (or a small Python/Node image) and configure depends_on using the long-form syntax with condition: service_healthy targeting db.
+
+Run a command on startup that confirms db:5432 is reachable (for example, using nc -zv db 5432) and keeps the container alive.
+
+Network Isolation:
+
+Place both services on a custom bridge network named app-net.
+
+Do not publish port 5432 to the host machine.
+
+Run, Verify & Clean Up: Write the commands to:
+
+Bring the stack up in detached mode and verify that db shows (healthy) before app finishes starting.
+
+Check live container resource limits with docker stats --no-stream.
+
+Tear down the containers and network while keeping pg-data intact, plus the single flag you would add to also remove the volume.
+
