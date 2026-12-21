@@ -1,0 +1,23 @@
+https://leetcode.com/problems/linked-list-cycle/?envType=study-plan-v2&envId=top-interview-150
+
+creaste fast and slow pointer,
+both are head
+check if their next if not null
+slow = slow and next
+fast -= fast and next and next
+
+if slow == fast
+return true else flase
+
+ex 
+
+1,2,3,4-2
+
+iteration  slow   fast
+1           1       1
+2           2       3
+3           3       2
+4              4    4
+
+
+revise 1 

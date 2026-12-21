@@ -1,6 +1,6 @@
 https://leetcode.com/problems/contains-duplicate-ii/submissions/2193668366/
 Find duplicate numbers. If the distance is less than or equal to k, return true. else false
-
+check whether the same number appears at least twice, and the distance between its two indices is at most
 
 decalre a map
  traverse and Checks whether the current number is already present in our map
@@ -22,3 +22,5 @@ at index 3
 3-0
 =3
 3<=3 retunr true
+
+revise 1 

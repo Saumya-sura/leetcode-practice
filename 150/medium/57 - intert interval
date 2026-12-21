@@ -8,7 +8,8 @@ Makes sure we don't go outside the array. e ending value of the current intervas
 merge
 
 then add rmaiing
-
+revise 1 
+comeplxt medium
 ex
 intervals = {{1,3},{6,9}};
 newInterval = {2,5};

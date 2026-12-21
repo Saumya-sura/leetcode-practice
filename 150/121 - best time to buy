@@ -1,0 +1,32 @@
+https://leetcode.com/problems/best-time-to-buy-and-sell-stock/description/?envType=study-plan-v2&envId=top-interview-150
+
+declare min price as max  i.e a larger num 
+ and a maxprice as 0 
+iterate  and check if curr price is min or the min pr is 
+ for profit diff betwene curr and minp
+and max to cal profit if we sell at curr 
+then return max p 
+
+ex 
+prices = {7, 1, 5, 3, 6, 4};
+
+min p=7,
+min price = min 7,1
+minp = 1
+profit =0
+
+day 2
+price =1
+min =1
+profit =0
+day 3
+price =5 min =1, profit =4
+
+
+repeat this till
+end  day 6 profit =3 but max =5
+
+
+Revise: 1
+
+
