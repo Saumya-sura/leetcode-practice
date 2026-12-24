@@ -13,6 +13,8 @@ Transfer map values into the answer
 
 return ans
 
+revise 1
+
 
 ex:
 {"eat", "tea", "tan", "ate"}

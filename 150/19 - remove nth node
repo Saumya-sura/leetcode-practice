@@ -1,0 +1,35 @@
+https://leetcode.com/problems/remove-nth-node-from-end-of-list/submissions/2219549543/?envType=study-plan-v2&envId=top-interview-150
+
+create a dummy ndoe
+crease fast and slow
+
+move fast ahead why i is less = n
+
+
+now mvoe both tpgether
+store the ndoe to todelete
+skip tht node
+delte it
+get the update head 
+
+delete dummy
+return newhead
+
+
+ex
+[1,2,3,4,5]
+n=2
+fast   slow
+0       0
+1       0   
+2       0
+3       0
+4       1
+5       2
+
+delete 4
+connect 3-5
+1-2-3-5
+
+
+revise 1 

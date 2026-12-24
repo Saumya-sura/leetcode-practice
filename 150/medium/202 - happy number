@@ -14,3 +14,6 @@ continue while we havent reached 1 i.e our HN or we havent encoutnered it beofre
 
 then extract last dig sq it  and remov elast digit make newly cal num our sum
 If we reached 1, return true else flase
+
+revise 1 
+compelxity med
