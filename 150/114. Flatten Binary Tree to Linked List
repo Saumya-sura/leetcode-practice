@@ -1,0 +1,30 @@
+https://leetcode.com/problems/flatten-binary-tree-to-linked-list/description/?envType=study-plan-v2&envId=top-interview-150
+
+create prev
+edge case
+recrusive call right
+recurvie left
+connect rigth to prev
+remove left
+update prev
+
+ex
+        1
+       / \
+      2   5
+     / \   \
+    3   4   6
+
+flatten 1
+1- rigth =5
+5- right 6
+null
+
+prev =6
+
+Now we process node 1's left subtree.
+4 -> 5 -> 6 -> NULL
+3 -> 4 -> 5 -> 6 -> NULL
+2 -> 3 -> 4 -> 5 -> 6 -> NULL
+1 -> 2 -> 3 -> 4 -> 5 -> 6 -> NULL
+
