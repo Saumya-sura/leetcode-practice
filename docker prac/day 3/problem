@@ -1,0 +1,20 @@
+. Your Tasks
+Write a Dockerfile for the Node.js app using node:22-alpine:
+
+Set WORKDIR /app.
+
+Copy package*.json first and run npm install --omit=dev so editing server.js doesn't bust the dependency cache.
+
+Copy server.js, switch to the built-in non-root node user (USER node), expose 3000, and start with CMD ["node", "server.js"].
+
+Write a compose.yaml defining:
+
+cache service: uses redis:7-alpine, attaches a named volume redis-data to /data, and includes a healthcheck running ["CMD", "redis-cli", "ping"].
+
+api service: builds from ., maps port 3000:3000, sets REDIS_HOST=cache, and uses depends_on with condition: service_healthy so it waits for cache to be ready.
+
+Networking: put both services on a custom bridge network named app-net.
+
+Launch & Test Persistence:
+
+Start the stack with docker compose up -d --build.

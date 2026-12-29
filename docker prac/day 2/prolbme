@@ -1,0 +1,17 @@
+Write a multi-stage Dockerfile:
+
+Builder stage (python:3.12-slim as builder): install requirements.txt into a dedicated target or virtual environment (e.g., /install or /opt/venv).
+
+Final stage (python:3.12-slim): copy only the installed packages and app.py (no build tools or requirements.txt left behind), run as a non-root user, and expose port 8000.
+
+Add a HEALTHCHECK:
+
+Probe http://localhost:8000/health every 10s with a 3s timeout and 3 retries (using python stdlib urllib.request so you don't need curl installed inside the slim image).
+
+Build & Run with Persistent Logs:
+
+Build health-api:v1.
+
+Create a named volume api-logs.
+
+Run detached as health-api, mapping 8001:8000, mounting api-logs to /var/log/api, and setting APP_ENV=staging.

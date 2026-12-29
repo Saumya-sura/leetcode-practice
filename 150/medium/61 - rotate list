@@ -1,0 +1,67 @@
+https://leetcode.com/problems/rotate-list/submissions/1670107134/?envType=study-plan-v2&envId=top-interview-150
+
+create a func find 
+function finds the kth node in the linked lis
+declare cnt  and absed on it iterate till cnt is less than k 
+so u get k nodes
+
+return the original list if:
+- List is empty.
+- List contains only one node.
+- Rotation count is zero.
+
+
+cal length 
+declare tail  =head
+move tail until it reaches the last node.
+
+make lsit circular so we can rotate the list simply by finding the new breaking point
+Calculate the new tail position
+
+
+find new tail
+
+
+revise 1 
+complexity medium
+
+ex
+head = [1, 2, 3, 4, 5]
+k = 2
+
+- tail = 1
+- len = 1
+
+
+iteration  tail len
+1             2  same
+2              3
+3               4
+4            5
+- tail = 5
+- len = 5
+
+1 → 2 → 3 → 4 → 5
+
+
+k=2 % 5;  // 2
+stepsToNewTail = 5 - 2; // 3
+means our new tail will be node at position 3.
+
+- temp = 1
+- cnt = 1
+
+Iteration	temp	cnt
+Initial	1	1
+1	2	2
+2	3	3
+
+cnt < k is false.
+newTail = 3
+
+And node 3 points to node 4:
+
+newHead = 4
+
+break the connection after node 3.
+4 → 5 → 1 → 2 → 3

@@ -1,0 +1,40 @@
+https://leetcode.com/problems/reverse-nodes-in-k-group/submissions/2219548321/?envType=study-plan-v2&envId=top-interview-150
+
+create a dummy ndoe
+keep processing groups until fewer than k nodes remain.
+
+whether k nodes exist
+move k steps forward.
+
+If kth becomes nullptr, it means we don't have enough nodes
+
+Save the next group i.e stores the first node after our current group.
+
+revrse the grp
+standard linked-list reversal logic.
+- Save the next node in temp.
+- Reverse the current node's link.
+- Move prev forward.
+- Move curr forward.
+
+connect reversed grp
+- temp saves the old first node.
+- kth is now the new first node of the reversed group.
+- Connect the previous group to kth.
+- Move groupPrev to the old first node, which is now the last node
+
+
+return dummy.next
+
+ex 
+
+[1,2,3,4,5], k = 2
+first iter  rev
+second    rev
+
+
+third it  only 1  ndoe remain, but k=2 so breka out
+2 → 1 → 4 → 3 → 5
+
+reivse 1
+comeplity medium

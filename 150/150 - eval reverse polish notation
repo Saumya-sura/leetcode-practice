@@ -1,0 +1,29 @@
+https://leetcode.com/problems/evaluate-reverse-polish-notation/?envType=study-plan-v2&envId=top-interview-150
+
+declare a stack
+iterate
+hecks whether the current token is an operator.
+he most recently stored number. This is the right operand.
+take the next operand that is left operand
+Perform the operation and pushes the result back into the stack.
+If the token isn't an operator, it's a number.
+
+stoi() converts a string into an integer so "25" becomes 25
+
+return the top
+
+ex
+tokens = {"2", "1", "+", "3", "*"}
+
+push 2
+
+push 1
+2+1 = 3 push 3
+
+again push 3
+3,3
+3*3 =9
+ans =9
+
+
+revise =1

@@ -1,0 +1,30 @@
+https://leetcode.com/problems/invert-binary-tree/?envType=study-plan-v2&envId=top-interview-150
+check edge case
+current node's left child in temp
+right child become the left child.
+e original left child become the right child.
+ecursively invert the left subtree
+ecursively invert the right subtree.
+return root
+
+revuse 1
+
+ex
+        1
+       2  3
+      4 5
+
+
+      root =1, left =2, right =3
+      left =3,right=2
+
+      recursivle call left one since 3 doens thave any so its doen 
+      recursive right
+      left = 4, right =5;
+      right = 5, left =4
+
+
+      final 
+            1
+           3    2 
+              5     4

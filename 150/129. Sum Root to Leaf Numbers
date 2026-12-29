@@ -1,0 +1,35 @@
+https://leetcode.com/problems/sum-root-to-leaf-numbers/description/?envType=study-plan-v2&envId=top-interview-150
+
+ hlper func dfs
+  it takes curr node and current sum
+  edge case
+
+  now add curr dig to cs
+  checks whether we have reached a leaf node.
+  f both children are NULL, return the number we have constructed.
+  
+  - Calculate the number from the left subtree.
+- Calculate the number from the right subtree.
+- Add both results.
+
+revise 1 
+    ex 
+    1
+   2 3
+
+   dfs root,0
+
+   cs = 0*10+1
+   cs=1
+
+   dfs(left, 1) + dfs(right, 1);
+
+   cs = 1 * 10 + 2;
+cs = 12;
+Node 2 is a leaf.
+return 12 
+
+go rightsimilarly we get 13 
+ 
+ add both we get 25
+ 

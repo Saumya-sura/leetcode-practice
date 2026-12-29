@@ -1,0 +1,25 @@
+https://leetcode.com/problems/symmetric-tree/?envType=study-plan-v2&envId=top-interview-150
+
+create a hleper fucnt ISM
+chek edge case
+
+now chekc 3 
+Both nodes must have the same value.
+Compare the left child of t1 with the right child of t2.
+Compare the left child of t2 with the right child of t1.
+
+
+revise 1 
+
+ex
+
+        1
+       2    2
+      3 4   4  3
+
+1==1 true
+2=2 ture
+3 =3
+4=4
+
+theorefore true

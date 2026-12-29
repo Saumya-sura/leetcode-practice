@@ -1,0 +1,9 @@
+{
+  "name": "node-counter",
+  "version": "1.0.0",
+  "main": "server.js",
+  "dependencies": {
+    "express": "^4.21.0",
+    "ioredis": "^5.4.1"
+  }
+}

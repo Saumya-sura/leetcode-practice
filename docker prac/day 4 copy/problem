@@ -1,0 +1,32 @@
+Reuse your Day 3 Dockerfile (with node:22-alpine, npm install --omit=dev, and USER node).
+
+Write a compose.yaml defining two services on a custom bridge network (proxy-net):
+
+api service:
+
+Builds from ..
+
+Loads APP_NAME from .env (using env_file or environment).
+
+Do NOT map ports to the host—keep it reachable only inside proxy-net (you can use expose: ["3000"] for documentation).
+
+proxy service:
+
+Uses nginx:alpine.
+
+Maps host port ${PUBLIC_PORT}:80 (pulling 8080 from .env).
+
+Bind-mounts ./nginx.conf to /etc/nginx/conf.d/default.conf:ro (read-only).
+
+Uses depends_on: [api].
+
+Launch the stack:
+
+Run docker compose up -d --build.
+
+3. Verification Checks
+curl http://localhost:8080/api/info returns JSON with "app": "day4-gateway" and a non-"direct" "forwardedFor" IP.
+
+curl http://localhost:3000/api/info fails (connection refused), proving the Node API is isolated from the host.
+
+docker compose exec proxy sh -c "touch /etc/nginx/conf.d/default.conf" fails with Read-only file system, confirming the :ro mount works.

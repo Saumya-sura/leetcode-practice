@@ -1,0 +1,36 @@
+https://leetcode.com/problems/path-sum/description/?envType=study-plan-v2&envId=top-interview-150
+
+edge case
+base case for a leaf node.
+
+main recursive logic.
+
+We explore both sides:
+1. Go to the left child.
+2. Go to the right child.
+moving to the child, subtract the current node's value from targetSum.
+
+Why subtract?
+Because we have already included the current node in our path
+
+
+
+revise 1
+ex
+        5
+       4   8
+      11  13    4
+     7  2           1
+
+ts =22
+22-5 = 17
+
+now left  =4
+4,17 = 13
+
+11,13 =2
+now we react 7 but its a lef chekc if  7==2
+false backtrack
+2,2
+yes =
+5-4--11-2 is path 
