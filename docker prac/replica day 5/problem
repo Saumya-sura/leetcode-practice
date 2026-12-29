@@ -1,0 +1,21 @@
+Scale the api service:
+
+Run 3 replicas using deploy.replicas: 3 (make sure api does not have a fixed container_name or host ports, otherwise replicas will collide).
+
+Add a restart policy: restart: unless-stopped.
+
+Cap each replica's resources under deploy.resources.limits to cpus: "0.5" and memory: 128M.
+
+Keep proxy in front:
+
+Same nginx:alpine service on proxy-net, mapping ${PUBLIC_PORT}:80 and mounting ./nginx.conf:/etc/nginx/conf.d/default.conf:ro, with depends_on: [api].
+
+Add an on-demand debug profile:
+
+Add a third service named tester using curlimages/curl:latest on proxy-net with command: ["sleep", "infinity"] and profiles: ["debug"].
+
+This ensures tester stays off during normal startups and only spins up when you explicitly ask for it.
+
+Launch the stack:
+
+Run docker compose up -d --build.

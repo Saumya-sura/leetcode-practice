@@ -21,3 +21,7 @@ i =0 char =a word =dog
 etc etc
 
 at end i =4  pattern.size = 4 return true
+
+revise 1 
+
+comeplxity medium

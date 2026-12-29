@@ -1,0 +1,29 @@
+https://leetcode.com/problems/same-tree/description/?envType=study-plan-v2&envId=top-interview-150
+
+edge case
+
+noe return to check 3 things
+
+compare values
+compare left subtree 
+comapre right subtree
+
+
+ex
+
+Tree P:          Tree Q:
+
+     1                1
+    / \              / \
+   2   3            2   3
+  /
+ 4
+
+ p=1, q =1  true
+ p left = 2, q left = 2
+ true
+
+ p left  of 2 =4, q left of 2 =null
+  since it vilaotes our edge case cond if (!p || !q) return false;
+  therefore flase
+  

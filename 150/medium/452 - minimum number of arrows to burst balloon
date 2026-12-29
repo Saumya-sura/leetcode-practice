@@ -13,6 +13,9 @@ increase arrow
 Update the arrow position to the ending point of the current balloon
 
 return the arrow
+
+revise 1
+
 ex
 
 points = {{10,16},{2,8},{1,6},{7,12}};

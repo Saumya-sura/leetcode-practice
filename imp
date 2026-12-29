@@ -1,3 +1,4 @@
 isalnum() - to check if it is alphanumbeirc
 tolower() - to covert to lowercase
 vector<int> a (n,1) - put 1 in every pos  in size n 
+    set<int>s(nums.begin(),nums.end()); create a sort and its sorted

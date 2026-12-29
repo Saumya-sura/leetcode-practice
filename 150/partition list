@@ -1,0 +1,56 @@
+https://leetcode.com/problems/partition-list/?envType=study-plan-v2&envId=top-interview-150
+
+rearrange the linked list so that:
+1. All nodes with values less than x come first.
+2. All nodes with values greater than or equal to x come after.
+3. The original relative order of nodes must be maintained.
+
+create two separate linked lists:
+List 1: Smaller than x
+List 2: Greater than or equal to x
+
+create 2 dummy ndoes
+
+create tail pointers so it helpsus add new nodes at the end of each list
+traverse
+
+check node val 
+if curr node is small then add it to small list
+then move small tail
+
+
+else large
+
+move to next og node
+
+
+connect both lista
+
+return ans
+
+revise 1 
+
+ex
+
+head = 1 → 4 → 3 → 2 → 5 → 2
+x = 3
+small: 0 → NULL
+large: 0 → NULL
+
+
+curr node       cond             action
+1               small               s
+4               l                   l
+3
+2
+5
+2
+    
+    sl = 0-1-2-2
+    ll=0-4-3-5
+
+    remove the dummy nodes and connect the two actual lists.
+    [1, 2, 2, 4, 3, 5]
+
+    revise 1 
+    

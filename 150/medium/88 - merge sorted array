@@ -1,3 +1,4 @@
+https://leetcode.com/problems/merge-sorted-array/description/
 create 3 pointers 1 points to last pos in n1 and other in anaother 
 and last poitner in pos where we put the next biggest elemen
 now start comparing form back 

@@ -1,0 +1,30 @@
+https://leetcode.com/problems/minimum-size-subarray-sum/description/?envType=study-plan-v2&envId=top-interview-150
+declare n for size, l and r and one s for subarry 
+declare ml since dont knwo then int max 
+iterate for r and  add it to subarrya 
+
+whiel subarray >= target
+check ml
+and remove from suabrray  and increase l 
+return the ml 
+
+ex:
+
+Example:
+target = 7
+nums = [2,3,1,2,4,3]
+
+A window [4,3] has sum 7 and length 2.
+
+When `r = 5`, the window is `[2,3,1,2,4,3]` and `sum = 15`.
+
+Shrinking steps:
+- Remove `nums[l] = 2`, increase `l` from 0 to 1. Remaining sum = `13`, window `[3,1,2,4,3]`.
+- Remove `nums[l] = 3`, increase `l` from 1 to 2. Remaining sum = `10`, window `[1,2,4,3]`.
+- Remove `nums[l] = 1`, increase `l` from 2 to 3. Remaining sum = `9`, window `[2,4,3]`.
+- Remove `nums[l] = 2`, increase `l` from 3 to 4. Remaining sum = `7`, window `[4,3]`.
+
+Now the sum is still at least `7`, so it is valid. The window length is `2`, which is the smallest valid length found, so return `2`.
+
+revise:1
+Complexity:
